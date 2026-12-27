@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XDX",
+    "DID",
+    "XDX"
+  ],
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "D": "minecraft:redstone",
+    "I": "weather2:tornado_sensor"
+  },
+  "result": {
+    "id": "weather2:tornado_siren",
+    "count": 1
+  }
+}

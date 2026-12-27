@@ -1,0 +1,16 @@
+{
+  "title": "itemGroup.weather2",
+  "icon": "weather2:weather_item",
+  "items": [
+    "weather2:weather_item",
+    "weather2:tornado_siren",
+    "weather2:tornado_sensor",
+    "weather2:weather_deflector",
+    "weather2:weather_forecast",
+    "weather2:weather_radar",
+    "weather2:sand_layer",
+    "weather2:anemometer",
+    "weather2:wind_vane",
+    "weather2:wind_turbine"
+  ]
+}

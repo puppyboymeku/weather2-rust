@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XIX",
+    "IDI",
+    "XIX"
+  ],
+  "key": {
+    "X": "weather2:weather_item",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:redstone"
+  },
+  "result": {
+    "id": "weather2:weather_radar",
+    "count": 1
+  }
+}

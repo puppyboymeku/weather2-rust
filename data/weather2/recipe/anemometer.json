@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "XDX",
+    "X X"
+  ],
+  "key": {
+    "X": "weather2:weather_item",
+    "D": "minecraft:redstone"
+  },
+  "result": {
+    "id": "weather2:anemometer",
+    "count": 1
+  }
+}

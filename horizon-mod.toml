@@ -1,0 +1,18 @@
+id = "weather2"
+name = "Weather2"
+version = "1.20.1-2.8.3"
+description = "Rust port of Weather2: natural storms, dark storm clouds, heavy rain, thunder and lightning, tornadoes that pick up and fling all common blocks, wind, sand and snow storms, weather blocks, a weather radar screen, and an in-game settings page."
+authors = ["corosauce (original Java mod)", "Weather2 Rust port"]
+license = "LGPL-2.1-only"
+license_url = "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+credits = "Ported from Weather2 for Minecraft Forge (https://github.com/corosauce/weather2)"
+homepage = "https://github.com/corosauce/weather2"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+ported_from = { id = "weather2", version = "1.20.1-2.8.3", license = "LGPL-2.1-only", url = "https://github.com/corosauce/weather2" }
+
+[native]
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

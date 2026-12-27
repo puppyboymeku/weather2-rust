@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "DXD",
+    "X X"
+  ],
+  "key": {
+    "X": "weather2:weather_item",
+    "D": "minecraft:redstone"
+  },
+  "result": {
+    "id": "weather2:wind_vane",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XDX",
+    "DID",
+    "XDX"
+  ],
+  "key": {
+    "X": "weather2:weather_item",
+    "D": "minecraft:redstone",
+    "I": "minecraft:compass"
+  },
+  "result": {
+    "id": "weather2:weather_forecast",
+    "count": 1
+  }
+}
