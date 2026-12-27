@@ -1,0 +1,14 @@
+{
+  "textures": [
+    "weather2:hail_ice"
+  ],
+  "horizon:behaviour": {
+    "velocity": [0.0, -2.2, 0.0],
+    "velocity_jitter": [0.0, 0.0, 0.0],
+    "gravity": 2.2,
+    "friction": 1.0,
+    "lifetime": 100,
+    "size": [0.13, 0.09],
+    "alpha": [1.0, 0.8]
+  }
+}

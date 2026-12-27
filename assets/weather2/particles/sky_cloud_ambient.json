@@ -1,0 +1,39 @@
+{
+  "textures": [
+    "weather2:sky_sheet_a",
+    "weather2:sky_sheet_b",
+    "weather2:sky_sheet_c",
+    "weather2:sky_sheet_d",
+    "weather2:sky_sheet_e",
+    "weather2:sky_sheet_f",
+    "weather2:sky_pouch_a",
+    "weather2:sky_pouch_b",
+    "weather2:sky_pouch_c",
+    "weather2:sky_pouch_d",
+    "weather2:sky_pouch_e",
+    "weather2:sky_pouch_f"
+  ],
+  "horizon:behaviour": {
+    "animation": "random",
+    "velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "velocity_jitter": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "friction": 1.0,
+    "lifetime": 12000,
+    "size": [
+      0.001,
+      0.001
+    ],
+    "alpha": [
+      0.0,
+      0.0
+    ]
+  }
+}

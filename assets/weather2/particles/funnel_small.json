@@ -1,0 +1,15 @@
+{
+  "textures": [
+    "weather2:funnel_dark",
+    "weather2:funnel_dark_b"
+  ],
+  "horizon:behaviour": {
+    "animation": "random",
+    "velocity": [0.0, 0.03, 0.0],
+    "velocity_jitter": [0.02, 0.02, 0.02],
+    "friction": 0.93,
+    "lifetime": 24,
+    "size": [1.15, 0.65],
+    "alpha": [0.9, 0.0]
+  }
+}

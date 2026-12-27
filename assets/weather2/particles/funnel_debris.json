@@ -1,0 +1,16 @@
+{
+  "textures": [
+    "weather2:debris_1",
+    "weather2:debris_2",
+    "weather2:debris_3"
+  ],
+  "horizon:behaviour": {
+    "velocity": [0.0, 0.06, 0.0],
+    "velocity_jitter": [0.03, 0.03, 0.03],
+    "gravity": 0.12,
+    "friction": 0.96,
+    "lifetime": 30,
+    "size": [0.45, 0.8],
+    "alpha": [1.0, 0.0]
+  }
+}

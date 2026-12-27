@@ -1,0 +1,13 @@
+{
+  "textures": [
+    "weather2:sand_grain_a",
+    "weather2:sand_grain_b"
+  ],
+  "horizon:behaviour": {
+    "velocity": [0.0, -0.01, 0.0],
+    "animation": "random",
+    "lifetime": 4000,
+    "size": [0.18, 0.18],
+    "alpha": [0.95, 0.95]
+  }
+}

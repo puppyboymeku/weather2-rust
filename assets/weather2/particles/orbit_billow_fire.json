@@ -1,0 +1,28 @@
+{
+  "textures": [
+    "weather2:funnel_fire"
+  ],
+  "horizon:behaviour": {
+    "animation": "random",
+    "velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "velocity_jitter": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "friction": 1.0,
+    "lifetime": 28,
+    "size": [
+      1.96,
+      1.26
+    ],
+    "alpha": [
+      0.9,
+      0.0
+    ]
+  }
+}

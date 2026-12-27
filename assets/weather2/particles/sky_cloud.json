@@ -1,0 +1,30 @@
+{
+  "textures": [
+    "weather2:sky_cloud_a",
+    "weather2:sky_cloud_b",
+    "weather2:sky_cloud_c"
+  ],
+  "horizon:behaviour": {
+    "animation": "random",
+    "velocity": [
+      0.0,
+      0.001,
+      0.0
+    ],
+    "velocity_jitter": [
+      0.004,
+      0.002,
+      0.004
+    ],
+    "friction": 0.985,
+    "lifetime": 140,
+    "size": [
+      13.5,
+      16.0
+    ],
+    "alpha": [
+      0.85,
+      0.0
+    ]
+  }
+}
