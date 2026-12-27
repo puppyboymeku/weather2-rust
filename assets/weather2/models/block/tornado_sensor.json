@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "weather2:block/tornado_sensor",
+    "sky_sheet_a": "weather2:block/sky_sheet_a",
+    "sky_sheet_b": "weather2:block/sky_sheet_b",
+    "sky_sheet_c": "weather2:block/sky_sheet_c",
+    "sky_sheet_d": "weather2:block/sky_sheet_d",
+    "sky_sheet_e": "weather2:block/sky_sheet_e",
+    "sky_sheet_f": "weather2:block/sky_sheet_f",
+    "sky_pouch_a": "weather2:block/sky_pouch_a",
+    "sky_pouch_b": "weather2:block/sky_pouch_b",
+    "sky_pouch_c": "weather2:block/sky_pouch_c",
+    "sky_pouch_d": "weather2:block/sky_pouch_d",
+    "sky_pouch_e": "weather2:block/sky_pouch_e",
+    "sky_pouch_f": "weather2:block/sky_pouch_f"
+  }
+}

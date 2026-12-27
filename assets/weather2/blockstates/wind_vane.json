@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "direction=0": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=1": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=2": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=3": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=4": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=5": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=6": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=7": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=8": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=9": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=10": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=11": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=12": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=13": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=14": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=15": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=16": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=17": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=18": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=19": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=20": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=21": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=22": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=23": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=24": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=25": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=26": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=27": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=28": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=29": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=30": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=31": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=32": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=33": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=34": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=35": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=36": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=37": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=38": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=39": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=40": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=41": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=42": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=43": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=44": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=45": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=46": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=47": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=48": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=49": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=50": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=51": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=52": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=53": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=54": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=55": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=56": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=57": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=58": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=59": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=60": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=61": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=62": {
+      "model": "weather2:block/wind_vane_base"
+    },
+    "direction=63": {
+      "model": "weather2:block/wind_vane_base"
+    }
+  }
+}
